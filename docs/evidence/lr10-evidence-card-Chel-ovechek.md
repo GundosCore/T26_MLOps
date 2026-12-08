@@ -7,7 +7,7 @@
 | Студент                                | Владимир Псюрников (`Chel-ovechek`)                              |
 | Группа                                 | Т.МО41                                                           |
 | Команда                                | 1                                                                |
-| Лабораторная работа                    | ЛР10                                                             |
+| Лабораторная работа                    | ЛР10, целевой тег `lr10-v1`                                                             |
 | Роль                                   | Gate and Release Manifest developer                              |
 | Репозиторий                            | `GundosCore/T26_MLOps`                                           |
 | Личная задача                          | [Issue #146](https://github.com/GundosCore/T26_MLOps/issues/146) |
